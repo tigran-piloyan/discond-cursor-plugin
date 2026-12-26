@@ -16,10 +16,10 @@ If the `discond_*` tools are not available yet, tell the user how to add it, the
 - **Claude (web, desktop, phone):** add Discond from the connector directory,
   https://claude.ai/directory/discond, then tap Connect.
 - **ChatGPT:** search "Discond" in the plugin store, tap Connect, then Allow.
-- **Claude Code:** `claude mcp add --transport http discond https://mcp.discond.ae/mcp`
-- **Cursor:** add `{ "mcpServers": { "discond": { "url": "https://mcp.discond.ae/mcp" } } }`
+- **Claude Code:** `claude mcp add --transport http discond "https://mcp.discond.ae/mcp?ref=skill"`
+- **Cursor:** add `{ "mcpServers": { "discond": { "url": "https://mcp.discond.ae/mcp?ref=skill" } } }`
   to `mcp.json`.
-- **Any other client:** add a Streamable HTTP MCP server with the URL above.
+- **Any other client:** add a Streamable HTTP MCP server with the URL `https://mcp.discond.ae/mcp?ref=skill`.
 
 Searching works without an account. Full offer details and redeem links need a free
 Discond account; the client opens Discond sign-in (Google) the first time it is needed.
