@@ -23,7 +23,7 @@ If the `discond_*` tools are not available yet, tell the user how to add it, the
 
 Searching works without an account. Full offer details and redeem links need a free
 Discond account; the client opens Discond sign-in (Google) the first time it is needed.
-Setup guide: https://www.discond.ae/en-us/developers
+Setup guide: https://www.discond.ae/en-us/developers?utm_source=agent-skill&utm_medium=referral&utm_campaign=uae-places-finder
 
 ## Steps
 

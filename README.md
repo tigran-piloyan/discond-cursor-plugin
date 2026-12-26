@@ -39,7 +39,7 @@ Manual setup without the plugin:
 { "mcpServers": { "discond": { "url": "https://mcp.discond.ae/mcp" } } }
 ```
 
-Docs: https://www.discond.ae/en-us/developers ·
+Docs: https://www.discond.ae/en-us/developers?utm_source=github&utm_medium=referral&utm_campaign=plugin-readme ·
 Privacy: https://www.discond.ae/en-us/privacy ·
 Terms: https://www.discond.ae/en-us/terms ·
 Support: support@discond.ae
