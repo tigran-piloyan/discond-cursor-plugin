@@ -19,6 +19,20 @@ Example prompts:
 2. Which discount programmes work at YO! Sushi, and which gives the most off?
 3. Show me the redeem link for the best deal at Hako Sushi.
 
+## Agent skills
+
+Four ready-made skills that use the Discond MCP server. Install them in Claude Code,
+Cursor, Codex and other agents with [skills.sh](https://skills.sh):
+
+```bash
+npx skills add tigran-piloyan/discond-cursor-plugin
+```
+
+- `uae-discounts`: find live deals at a merchant, in an area or in a category.
+- `uae-restaurant-picker`: pick a place to eat by area, cuisine, budget and must-haves.
+- `uae-places-finder`: suggest gyms, spas, hotels, kids activities and other places near an area.
+- `uae-best-card-at-place`: compare which card or membership gives the most off at one place.
+
 Manual setup without the plugin:
 
 ```json
