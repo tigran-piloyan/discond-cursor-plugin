@@ -1,5 +1,7 @@
 # Discond for Cursor
 
+[![MCP Badge](https://lobehub.com/badge/mcp/tigran-piloyan-discond-cursor-plugin)](https://lobehub.com/mcp/tigran-piloyan-discond-cursor-plugin)
+
 Search live discounts at UAE restaurants, cafés, spas and shops from Cursor's agent.
 Discond brings together Fazaa, The Entertainer, Talabat, Careem, Privilee, Smiles,
 bank and card offers and more.
