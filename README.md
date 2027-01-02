@@ -1,15 +1,15 @@
-# Discond for Cursor
+# Discond for Grok Build (formerly Cursor)
 
 [![MCP Badge](https://lobehub.com/badge/mcp/tigran-piloyan-discond-cursor-plugin)](https://lobehub.com/mcp/tigran-piloyan-discond-cursor-plugin)
 
-Search live discounts at UAE restaurants, cafés, spas and shops from Cursor's agent.
+Search live discounts at UAE restaurants, cafés, spas and shops from Grok Build's agent.
 Discond brings together Fazaa, The Entertainer, Talabat, Careem, Privilee, Smiles,
 bank and card offers and more.
 
 This plugin adds the Discond MCP server (`https://mcp.discond.ae/mcp`, read-only).
 
 - Searching works without an account.
-- Full offer details and redeem links need a free Discond account. Cursor opens
+- Full offer details and redeem links need a free Discond account. Grok Build opens
   Discond sign-in (Google) the first time you ask for one. Disconnect any time in
   Account → Connected apps on www.discond.ae.
 
@@ -22,7 +22,7 @@ Example prompts:
 ## Agent skills
 
 Four ready-made skills that use the Discond MCP server. Install them in Claude Code,
-Cursor, Codex and other agents with [skills.sh](https://skills.sh):
+Grok Build, Codex and other agents with [skills.sh](https://skills.sh):
 
 ```bash
 npx skills add tigran-piloyan/discond-mcp
