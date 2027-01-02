@@ -8,7 +8,7 @@
     "email": "support@discond.ae"
   },
   "homepage": "https://www.discond.ae/en-us/developers",
-  "repository": "https://github.com/tigran-piloyan/discond-cursor-plugin",
+  "repository": "https://github.com/tigran-piloyan/discond-mcp",
   "license": "MIT",
   "keywords": ["uae", "dubai", "discounts", "deals", "restaurants", "mcp"],
   "logo": "assets/logo.png"

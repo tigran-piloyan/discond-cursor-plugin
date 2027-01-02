@@ -25,7 +25,7 @@ Four ready-made skills that use the Discond MCP server. Install them in Claude C
 Cursor, Codex and other agents with [skills.sh](https://skills.sh):
 
 ```bash
-npx skills add tigran-piloyan/discond-cursor-plugin
+npx skills add tigran-piloyan/discond-mcp
 ```
 
 - `uae-discounts`: find live deals at a merchant, in an area or in a category.
